@@ -1,0 +1,199 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+}
+
+/* Main Grid */
+
+.container{
+
+    width:90%;
+    margin:30px auto;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    grid-template-rows:80px auto 60px;
+
+    grid-template-areas:
+    "header header"
+    "cart summary"
+    "footer footer";
+
+    gap:30px;
+}
+
+
+/* Header */
+
+.header{
+
+    grid-area:header;
+
+    display:grid;
+
+    grid-template-columns:200px 1fr;
+
+    align-items:center;
+}
+
+.logo{
+
+    font-size:30px;
+    font-weight:bold;
+}
+
+.orange{
+    color:orange;
+}
+
+.blue{
+    color:blue;
+}
+
+nav{
+    text-align:center;
+}
+
+nav a{
+
+    text-decoration:none;
+    margin:20px;
+    color:black;
+}
+
+
+/* Cart */
+
+.cart{
+
+    grid-area:cart;
+}
+
+.cart h1{
+
+    margin-bottom:30px;
+}
+
+.heading{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr;
+
+    padding:10px 0;
+
+    border-bottom:1px solid gray;
+
+    font-weight:bold;
+}
+
+.item{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 40px;
+
+    padding:20px 0;
+
+    align-items:center;
+
+    border-bottom:1px solid #ddd;
+}
+
+.item span{
+
+    color:red;
+    cursor:pointer;
+}
+
+
+/* Summary */
+
+.summary{
+
+    grid-area:summary;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    padding:20px;
+
+    background:white;
+}
+
+.summary input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+}
+
+.summary button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#2d7df6;
+
+    color:white;
+
+    border:none;
+
+    margin-bottom:20px;
+
+    border-radius:5px;
+}
+
+.bill p{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin:15px 0;
+}
+
+.bill h3{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:15px;
+}
+
+.pay{
+
+    margin-top:25px;
+
+    background:orange !important;
+}
+
+
+/* Footer */
+
+.footer{
+
+    grid-area:footer;
+}
+
+.footer a{
+
+    text-decoration:none;
+
+    color:black;
+
+    font-size:20px;
+}

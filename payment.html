@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+
+    <link rel="stylesheet" href="style3.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Left Section -->
+
+    <div class="left">
+
+        <p class="small">Checkout</p>
+
+        <h2>Contact Details</h2>
+
+        <label>Email ID</label>
+
+        <input type="email" placeholder="John Doe">
+
+        <h2>Payment</h2>
+
+        <div class="payment-type">
+
+            <div class="box active">
+                <i class="fa-regular fa-credit-card"></i>
+                <p>Card</p>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-bitcoin-sign"></i>
+                <p>Crypto</p>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-building-columns"></i>
+                <p>Bank</p>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+
+        </div>
+
+        <div class="form">
+
+            <label>Card Number</label>
+            <input type="text" placeholder="1234 5678 9012 3456">
+
+            <div class="row">
+
+                <div>
+                    <label>Expiry</label>
+                    <input type="text" placeholder="MM/YY">
+                </div>
+
+                <div>
+                    <label>CVC</label>
+                    <input type="text" placeholder="123">
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div>
+                    <label>Country</label>
+
+                    <select>
+                        <option>India</option>
+                        <option>USA</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>ZIP</label>
+                    <input type="text" placeholder="110001">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Right Section -->
+
+    <div class="right">
+
+        <h1>Order Summary</h1>
+
+        <div class="summary">
+
+            <label>Enter Coupon Code</label>
+
+            <div class="coupon">
+
+                <input type="text" placeholder="COUPON CODE">
+
+                <button>Apply Coupon</button>
+
+            </div>
+
+            <p>Sub Total <span>₹4,700</span></p>
+
+            <p>Taxes <span>₹299</span></p>
+
+            <p>Discount <span>₹0</span></p>
+
+            <hr>
+
+            <h3>Total <span>₹4,999</span></h3>
+
+        </div>
+
+        <button class="pay">Pay Now ₹4,999</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
